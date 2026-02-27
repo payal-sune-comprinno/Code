@@ -4,6 +4,9 @@ public class Even_odd {
         int a=5;
         if(a%2==0)
         {
+            System.out.println("even");
+        }
+        else{
             System.out.println("odd");
         }
 
