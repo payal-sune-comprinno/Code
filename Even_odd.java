@@ -9,6 +9,6 @@ public class Even_odd {
         else{
             System.out.println("odd");
         }
-
+System.out.println("Completed");
     }
 }
